@@ -1,26 +1,26 @@
 class Mcpguard < Formula
   desc "Zero-dependency MCP security scanner with SARIF 2.1.0 output"
   homepage "https://github.com/h4-labs/mcpguard"
-  version "0.3.1"
+  version "0.4.0"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/h4-labs/mcpguard/releases/download/v0.3.1/mcpguard_v0.3.1_darwin_arm64"
-      sha256 "aa476f823915c6733c3d2d91c0dc12a8fff619a4578d8f83dfe075e6bdae7380"
+      url "https://github.com/h4-labs/mcpguard/releases/download/v0.4.0/mcpguard_v0.4.0_darwin_arm64"
+      sha256 "bf4b6ea84e19a9ac646a236265e391dbbeb850ff6e744dde94cab9f3d34aa1b0"
     else
-      url "https://github.com/h4-labs/mcpguard/releases/download/v0.3.1/mcpguard_v0.3.1_darwin_amd64"
-      sha256 "b00085bbecdcce537a37835b6715f5193ab2bf4b88e05a1297e7fe5d1ee328ff"
+      url "https://github.com/h4-labs/mcpguard/releases/download/v0.4.0/mcpguard_v0.4.0_darwin_amd64"
+      sha256 "4162ee29dddfe5930696a30c64746a745ebf067622e462cb6db0650f66de7251"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/h4-labs/mcpguard/releases/download/v0.3.1/mcpguard_v0.3.1_linux_arm64"
-      sha256 "fa74ec5508a8f72ac584bbd93466f903661cd7b0dc4585c3e9984a9c0a79f18e"
+      url "https://github.com/h4-labs/mcpguard/releases/download/v0.4.0/mcpguard_v0.4.0_linux_arm64"
+      sha256 "0f2884674e99c012d6a46235da60ff87d4b229872dba32dcece902d4f6e34a5e"
     else
-      url "https://github.com/h4-labs/mcpguard/releases/download/v0.3.1/mcpguard_v0.3.1_linux_amd64"
-      sha256 "3d0b17231b0f8ce322b9557c4564a0ef8fccd0cf722b01f15f1d01c9969d3662"
+      url "https://github.com/h4-labs/mcpguard/releases/download/v0.4.0/mcpguard_v0.4.0_linux_amd64"
+      sha256 "a46b1b4669751e4ef86ff56d10f79bef339fca8cdb8814ff450711f053799215"
     end
   end
 
