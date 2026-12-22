@@ -1,26 +1,26 @@
 class AsarCensus < Formula
   desc "Pure-Go Electron fuse wire and app.asar security auditor with SARIF 2.1.0 output"
   homepage "https://github.com/h4-labs/asar-census"
-  version "0.1.0"
+  version "0.2.0"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/h4-labs/asar-census/releases/download/v0.1.0/asar-census_v0.1.0_darwin_arm64"
-      sha256 "257f5e3ef2a62ce288d99efdeb797ffb6adebfcf5e2856fe29bd995d515bd8cd"
+      url "https://github.com/h4-labs/asar-census/releases/download/v0.2.0/asar-census_v0.2.0_darwin_arm64"
+      sha256 "29b5517d9b9023959a9a4366474b734c48ec5832553ba5dc194e433814e1788c"
     else
-      url "https://github.com/h4-labs/asar-census/releases/download/v0.1.0/asar-census_v0.1.0_darwin_amd64"
-      sha256 "284b289bfa723340f9f3887f9d3b7107161436e68a2f15257f899014308502d8"
+      url "https://github.com/h4-labs/asar-census/releases/download/v0.2.0/asar-census_v0.2.0_darwin_amd64"
+      sha256 "87fb644ea5fd7690948f42d01377d91eab45a911ade90844e73fc79748989c80"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/h4-labs/asar-census/releases/download/v0.1.0/asar-census_v0.1.0_linux_arm64"
-      sha256 "23c6cf1b3bb503f873f7c4df20eee5cafce79a7600d6e7a9e474d9ff4f8df6da"
+      url "https://github.com/h4-labs/asar-census/releases/download/v0.2.0/asar-census_v0.2.0_linux_arm64"
+      sha256 "ce9e949792e72a5eab9cf44f097541884db87cddc6dd27f5cfc44da897742adb"
     else
-      url "https://github.com/h4-labs/asar-census/releases/download/v0.1.0/asar-census_v0.1.0_linux_amd64"
-      sha256 "4e6ef1a22a83d9d90d686054710a65c1c1290237a34a398ee028e2bda790bdaf"
+      url "https://github.com/h4-labs/asar-census/releases/download/v0.2.0/asar-census_v0.2.0_linux_amd64"
+      sha256 "232d9f31121f20e23b90c19858978c1528d48787e028347728a1b2aa75d196d2"
     end
   end
 
