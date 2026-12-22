@@ -30,6 +30,6 @@ class AsarCensus < Formula
   end
 
   test do
-    assert_match "0.1.0", shell_output("#{bin}/asar-census version")
+    assert_match "0.2.0", shell_output("#{bin}/asar-census version")
   end
 end
