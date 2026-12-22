@@ -30,6 +30,6 @@ class Agentir < Formula
   end
 
   test do
-    assert_match "0.5.1", shell_output("#{bin}/agentir version")
+    assert_match "0.6.0", shell_output("#{bin}/agentir version")
   end
 end
