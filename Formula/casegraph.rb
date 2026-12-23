@@ -1,26 +1,26 @@
 class Casegraph < Formula
   desc "Pure-Go local dual-graph evidence workbench composing DFIR and audit CLIs over SQLite WAL"
   homepage "https://github.com/h4-labs/casegraph"
-  version "0.5.1"
+  version "0.7.0"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/h4-labs/casegraph/releases/download/v0.5.1/casegraph_0.5.1_darwin_arm64"
-      sha256 "8c0fd2098df6208b887b7bfd763dac81f47547a38b1a839e2d2cb9b6c7888e13"
+      url "https://github.com/h4-labs/casegraph/releases/download/v0.7.0/casegraph_0.7.0_darwin_arm64"
+      sha256 "15218bc864ddf648657b54e83b184484b60ac3d8e3ee3be3bf014d16dfeb24a6"
     else
-      url "https://github.com/h4-labs/casegraph/releases/download/v0.5.1/casegraph_0.5.1_darwin_amd64"
-      sha256 "0d098fa12c637575347d46298605193b5f09c285a0dbdcd11b77d326ba97bc67"
+      url "https://github.com/h4-labs/casegraph/releases/download/v0.7.0/casegraph_0.7.0_darwin_amd64"
+      sha256 "2f58add2e1d000fe2f5758a1989d91474d63a3c000ec8087504c138367a7380a"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/h4-labs/casegraph/releases/download/v0.5.1/casegraph_0.5.1_linux_arm64"
-      sha256 "f95e45eead1bc04a810a92ba7e5985bd8cb12155b5158630b796d2a662b867db"
+      url "https://github.com/h4-labs/casegraph/releases/download/v0.7.0/casegraph_0.7.0_linux_arm64"
+      sha256 "024e53ed1b6b5f85fbfde12e3079b0f6549d107a5df2c0794ead82f24e0910ef"
     else
-      url "https://github.com/h4-labs/casegraph/releases/download/v0.5.1/casegraph_0.5.1_linux_amd64"
-      sha256 "52a51e34394fbdbcbed9018d8dba508444df7af4dd6ded9c7d3b5d2f4b5bad1c"
+      url "https://github.com/h4-labs/casegraph/releases/download/v0.7.0/casegraph_0.7.0_linux_amd64"
+      sha256 "5d878cec6b5c8b90756538ac17ff0b7e65e837a00f65cc489b3ac29b9877c254"
     end
   end
 
@@ -30,6 +30,6 @@ class Casegraph < Formula
   end
 
   test do
-    assert_match "0.5.1", shell_output("#{bin}/casegraph version")
+    assert_match "0.7.0", shell_output("#{bin}/casegraph version")
   end
 end
