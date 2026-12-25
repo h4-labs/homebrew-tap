@@ -1,26 +1,26 @@
 class McpDiff < Formula
   desc "Zero-dependency pure-Go MCP registry, local config, and tools/list drift auditor"
   homepage "https://github.com/h4-labs/mcp-diff"
-  version "0.3.1"
+  version "0.4.0"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/h4-labs/mcp-diff/releases/download/v0.3.1/mcp-diff_v0.3.1_darwin_arm64"
-      sha256 "a88b20c1086d850f634d03339cff3d7a2faf8c9a9d913cfff659a730edfcd0c0"
+      url "https://github.com/h4-labs/mcp-diff/releases/download/v0.4.0/mcp-diff_v0.4.0_darwin_arm64"
+      sha256 "fb73e7436b921a56488e6d91c06090072408d2e55ea28bb8ccd939e5cd9f2207"
     else
-      url "https://github.com/h4-labs/mcp-diff/releases/download/v0.3.1/mcp-diff_v0.3.1_darwin_amd64"
-      sha256 "52c8cf9486d9bbdafad43cfe3ce35640576c90ba19bfd16d510e6e224fb3c740"
+      url "https://github.com/h4-labs/mcp-diff/releases/download/v0.4.0/mcp-diff_v0.4.0_darwin_amd64"
+      sha256 "2f66b98f4829ff04406081de35fb3aae42ce9e8750f5132533c4dfe3a0a67106"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/h4-labs/mcp-diff/releases/download/v0.3.1/mcp-diff_v0.3.1_linux_arm64"
-      sha256 "be82370d4df34a89552f6527e373fa7c791e31c0e2d372a072af94432794d772"
+      url "https://github.com/h4-labs/mcp-diff/releases/download/v0.4.0/mcp-diff_v0.4.0_linux_arm64"
+      sha256 "1bb1886eacb71fa4d1148dcd6102abfe6d63ea2666bf3ef80fd54508fc2285d5"
     else
-      url "https://github.com/h4-labs/mcp-diff/releases/download/v0.3.1/mcp-diff_v0.3.1_linux_amd64"
-      sha256 "e27543170882fecb95508b5fe2ad7a9980efc8dd27d12ee776280e5eb8e8e5c7"
+      url "https://github.com/h4-labs/mcp-diff/releases/download/v0.4.0/mcp-diff_v0.4.0_linux_amd64"
+      sha256 "14445530d2b58584c09b4ee76c0386726cc99fd517934d5be7ac5a7ffe32df84"
     end
   end
 
@@ -30,6 +30,6 @@ class McpDiff < Formula
   end
 
   test do
-    assert_match "0.3.1", shell_output("#{bin}/mcp-diff version")
+    assert_match "0.4.0", shell_output("#{bin}/mcp-diff version")
   end
 end

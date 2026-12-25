@@ -1,26 +1,26 @@
 class Agentir < Formula
   desc "Offline DFIR collector and SQLite/WAL carver for AI coding agents"
   homepage "https://github.com/h4-labs/agentir"
-  version "0.8.1"
+  version "0.9.0"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/h4-labs/agentir/releases/download/v0.8.1/agentir_v0.8.1_darwin_arm64"
-      sha256 "b18989ae1a0d4e203004dd49744a4aed5593f2d31ff80ef123af6fe10f6e38f3"
+      url "https://github.com/h4-labs/agentir/releases/download/v0.9.0/agentir_v0.9.0_darwin_arm64"
+      sha256 "4f4aba4cc1006679cb5b024bbbef376b62ffe30e3a491ce4db2e6a2459aa0e05"
     else
-      url "https://github.com/h4-labs/agentir/releases/download/v0.8.1/agentir_v0.8.1_darwin_amd64"
-      sha256 "2c1f11995eb775355e64a2d969ad3292f19dee066f281e21245fad0b922904bb"
+      url "https://github.com/h4-labs/agentir/releases/download/v0.9.0/agentir_v0.9.0_darwin_amd64"
+      sha256 "b5c53fc69c3d244c0bc5bfbba51b008e8d5cbae311f00c3941d7a9b7c4775893"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/h4-labs/agentir/releases/download/v0.8.1/agentir_v0.8.1_linux_arm64"
-      sha256 "967effa91fe95f3fcd75d883d9616a5195ffd3940814ff84009b613a978f734d"
+      url "https://github.com/h4-labs/agentir/releases/download/v0.9.0/agentir_v0.9.0_linux_arm64"
+      sha256 "ca1bfeb00af7aa1c9684c314808abe14eaceacec55f4e333dcba057b748e0012"
     else
-      url "https://github.com/h4-labs/agentir/releases/download/v0.8.1/agentir_v0.8.1_linux_amd64"
-      sha256 "f2cf312114dfe3abeaa1ce7789bc990a896e5bd15d86b368fbaebcdf3e01cb63"
+      url "https://github.com/h4-labs/agentir/releases/download/v0.9.0/agentir_v0.9.0_linux_amd64"
+      sha256 "37641320a0dc028f7873c5760dc47ddd1d05ce7f260285401c459980418ab47c"
     end
   end
 
@@ -30,6 +30,6 @@ class Agentir < Formula
   end
 
   test do
-    assert_match "0.8.1", shell_output("#{bin}/agentir version")
+    assert_match "0.9.0", shell_output("#{bin}/agentir version")
   end
 end
