@@ -1,19 +1,19 @@
 class Bundletrace < Formula
   desc "Offline deterministic Rust (oxc) analyzer for JS bundles, Electron binaries, ASAR, VSIX/CRX, and HAR"
   homepage "https://github.com/h4-labs/bundletrace"
-  version "0.11.0"
+  version "0.12.0"
   license "Apache-2.0"
 
   on_macos do
-    url "https://github.com/h4-labs/bundletrace/archive/refs/tags/v0.11.0.tar.gz"
-    sha256 "e0240bd9c170ed2eb616e390c96309df5ac9eb8fe6ec2b77a8129692db81de6e"
+    url "https://github.com/h4-labs/bundletrace/archive/refs/tags/v0.12.0.tar.gz"
+    sha256 "0eef5228fb6e83d792d45d2c4ebc31e8adb7609b2e2fa5d686108654386087b5"
     depends_on "rust" => :build
   end
 
   on_linux do
     if Hardware::CPU.intel?
-      url "https://github.com/h4-labs/bundletrace/releases/download/v0.11.0/bundletrace-v0.11.0-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "62f8c70ca37397736a39a1241d7e7c44f83c3155449827b0013dea625107ba7f"
+      url "https://github.com/h4-labs/bundletrace/releases/download/v0.12.0/bundletrace-v0.12.0-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "9a2ed5134532d996d69029ad9e9b93f3ba9584b715565705ab8ef70d4aebf264"
     end
   end
 
@@ -26,6 +26,6 @@ class Bundletrace < Formula
   end
 
   test do
-    assert_match "0.11.0", shell_output("#{bin}/bundletrace version")
+    assert_match "0.12.0", shell_output("#{bin}/bundletrace version")
   end
 end
