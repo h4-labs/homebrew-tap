@@ -1,26 +1,26 @@
 class Casegraph < Formula
   desc "Pure-Go local dual-graph evidence workbench composing DFIR and audit CLIs over SQLite WAL"
   homepage "https://github.com/h4-labs/casegraph"
-  version "0.14.0"
+  version "0.15.0"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/h4-labs/casegraph/releases/download/v0.14.0/casegraph_0.14.0_darwin_arm64"
-      sha256 "ef4492d35897aa2bc7096136fc395fdc8e1e8779fa37ba6f4db9d4d529075f4a"
+      url "https://github.com/h4-labs/casegraph/releases/download/v0.15.0/casegraph_0.15.0_darwin_arm64"
+      sha256 "6878c105a31d9f889a0e531be701d3a81a6738fab703885efea1a069c3c23736"
     else
-      url "https://github.com/h4-labs/casegraph/releases/download/v0.14.0/casegraph_0.14.0_darwin_amd64"
-      sha256 "3782185def33e74e050035da48b50cb7ce4d4b0cb51a738d12ce46c1d429b651"
+      url "https://github.com/h4-labs/casegraph/releases/download/v0.15.0/casegraph_0.15.0_darwin_amd64"
+      sha256 "764674053b20a69be08ce1ff017d9dbbcd6c4c88fe50da9be076179d04299956"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/h4-labs/casegraph/releases/download/v0.14.0/casegraph_0.14.0_linux_arm64"
-      sha256 "a703e92e300895422739c8ca34c4f1be94b4e33bd3faed2df4428145bc36495e"
+      url "https://github.com/h4-labs/casegraph/releases/download/v0.15.0/casegraph_0.15.0_linux_arm64"
+      sha256 "74255b006d81a326e33c42adf60c2b6ffb4f8fea71c266328b3cd080939d806f"
     else
-      url "https://github.com/h4-labs/casegraph/releases/download/v0.14.0/casegraph_0.14.0_linux_amd64"
-      sha256 "47f0563ddd1a274db01c3c13acf393c8c1f6bddb3c8ee86dbaa969e32e4286af"
+      url "https://github.com/h4-labs/casegraph/releases/download/v0.15.0/casegraph_0.15.0_linux_amd64"
+      sha256 "4b6ce069df034898090b5edf2fc7abee37b0a0f5b2cc3b922d7121ec16c24a22"
     end
   end
 
@@ -30,6 +30,6 @@ class Casegraph < Formula
   end
 
   test do
-    assert_match "0.14.0", shell_output("#{bin}/casegraph version")
+    assert_match "0.15.0", shell_output("#{bin}/casegraph version")
   end
 end
