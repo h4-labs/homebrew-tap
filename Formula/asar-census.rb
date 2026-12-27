@@ -1,26 +1,26 @@
 class AsarCensus < Formula
   desc "Pure-Go Electron fuse wire and app.asar security auditor with SARIF 2.1.0 output"
   homepage "https://github.com/h4-labs/asar-census"
-  version "0.3.0"
+  version "0.4.0"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/h4-labs/asar-census/releases/download/v0.3.0/asar-census_v0.3.0_darwin_arm64"
-      sha256 "38c0bee4c7ca55a3a7ed514848ecfd061188e6bd6089f20a61f0243ba8b4e4c5"
+      url "https://github.com/h4-labs/asar-census/releases/download/v0.4.0/asar-census_v0.4.0_darwin_arm64"
+      sha256 "9e0779059ee8120a52d359c59f6d9516e54e5448bf9434ddea44b7bf71c77bec"
     else
-      url "https://github.com/h4-labs/asar-census/releases/download/v0.3.0/asar-census_v0.3.0_darwin_amd64"
-      sha256 "b456656ad1d0de309ddfee4a3ee4317f17ef75ec5f1dfec72146d282dffd3337"
+      url "https://github.com/h4-labs/asar-census/releases/download/v0.4.0/asar-census_v0.4.0_darwin_amd64"
+      sha256 "fcc8db95acb175514da993da8b40f20a25c05b8419355ec0c4c7b56b0baadc65"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/h4-labs/asar-census/releases/download/v0.3.0/asar-census_v0.3.0_linux_arm64"
-      sha256 "23424ee6469e9302c3b3635797e6807fcc0519cd0e29cb0e59724dadd8c405b5"
+      url "https://github.com/h4-labs/asar-census/releases/download/v0.4.0/asar-census_v0.4.0_linux_arm64"
+      sha256 "0a4e18fd249e8ff56f5a3e0e998262c2be4e4e6340e3d48022545e8cb9e24786"
     else
-      url "https://github.com/h4-labs/asar-census/releases/download/v0.3.0/asar-census_v0.3.0_linux_amd64"
-      sha256 "1e902eddd1f437c84358e5ab4b1b5e294a8ad4667a3adc7dc2b5703521a3c555"
+      url "https://github.com/h4-labs/asar-census/releases/download/v0.4.0/asar-census_v0.4.0_linux_amd64"
+      sha256 "f613123ef08bb0df17c396399df6d3e6435adb7d930f7b887b620e254c96941f"
     end
   end
 
@@ -30,6 +30,6 @@ class AsarCensus < Formula
   end
 
   test do
-    assert_match "0.3.0", shell_output("#{bin}/asar-census version")
+    assert_match "0.4.0", shell_output("#{bin}/asar-census version")
   end
 end
