@@ -7,7 +7,7 @@ Official Homebrew formulas for [`h4-labs`](https://github.com/h4-labs) defensive
 ```bash
 brew tap h4-labs/tap
 brew install agentir agenttap asar-census mcp-diff casegraph mcpguard
-# Linux x86_64 binary currently published for bundletrace
+# macOS builds from source via cargo; Linux x86_64 uses the prebuilt release binary
 brew install bundletrace
 ```
 
