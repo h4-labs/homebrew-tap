@@ -1,16 +1,16 @@
 class Bloodray < Formula
   desc "Zero-authority offline reverse-engineering workbench, triple-ISA emulator, and structured decompiler in pure Blood"
   homepage "https://github.com/h4-labs/bloodray"
-  version "5.9.0"
+  version "6.0.0"
   license "Apache-2.0"
 
   on_linux do
     if Hardware::CPU.intel?
-      url "https://github.com/h4-labs/bloodray/releases/download/v5.9.0/bloodray-v5.9.0-linux-x86_64.tar.gz"
-      sha256 "19e7ae68bf5236cf9d838048f13f01c8e666cdbe437785e03caa904e336b487f"
+      url "https://github.com/h4-labs/bloodray/releases/download/v6.0.0/bloodray-v6.0.0-linux-x86_64.tar.gz"
+      sha256 "0e94d5e6cb04c107dd7f4aad1dc1261759c8a815e6f9ddf244b60618bd0ae944"
     elsif Hardware::CPU.arm?
-      url "https://github.com/h4-labs/bloodray/releases/download/v5.9.0/bloodray-v5.9.0-linux-arm64.tar.gz"
-      sha256 "92dad07d0d82e57a60d99dd4524e87e4830e33fac40f6fad1f771c962f62189a"
+      url "https://github.com/h4-labs/bloodray/releases/download/v6.0.0/bloodray-v6.0.0-linux-arm64.tar.gz"
+      sha256 "c1d7343daf96f63ed9d17567760cc7f3c46092069996cf4f4c69b9e61f7c6a68"
     end
   end
 
@@ -19,6 +19,6 @@ class Bloodray < Formula
   end
 
   test do
-    assert_match "5.9.0", shell_output("#{bin}/bloodray version")
+    assert_match "6.0.0", shell_output("#{bin}/bloodray version")
   end
 end
