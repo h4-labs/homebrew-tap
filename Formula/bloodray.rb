@@ -19,6 +19,6 @@ class Bloodray < Formula
   end
 
   test do
-    assert_match "4.5.0", shell_output("#{bin}/bloodray version")
+    assert_match "4.6.0", shell_output("#{bin}/bloodray version")
   end
 end
