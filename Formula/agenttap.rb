@@ -1,26 +1,26 @@
 class Agenttap < Formula
   desc "Offline MCP config scanner and inline runtime security proxy"
   homepage "https://github.com/h4-labs/agenttap"
-  version "0.13.0"
+  version "0.14.0"
   license "Apache-2.0"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/h4-labs/agenttap/releases/download/v0.13.0/agenttap_v0.13.0_darwin_arm64"
-      sha256 "8ed42af33664768c1854c1a14e2ae50b4e741777013f11813f419d363ea63ea0"
+      url "https://github.com/h4-labs/agenttap/releases/download/v0.14.0/agenttap_v0.14.0_darwin_arm64"
+      sha256 "bd3ab9565168d75acbeb19b20cb68eae6353784706a804955e12b22a514c9aa3"
     else
-      url "https://github.com/h4-labs/agenttap/releases/download/v0.13.0/agenttap_v0.13.0_darwin_amd64"
-      sha256 "e49baf3b05c29c09cdef19165a42872ea6cb66ff1a784a2ef650270f920ecc1d"
+      url "https://github.com/h4-labs/agenttap/releases/download/v0.14.0/agenttap_v0.14.0_darwin_amd64"
+      sha256 "794519198ba8ef1728b0f42cfb0cad1bdbedee8ba714268ee721ec2cdbac3f9b"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/h4-labs/agenttap/releases/download/v0.13.0/agenttap_v0.13.0_linux_arm64"
-      sha256 "5aa128b7fb261af69b681f8c2eb93d5c76331775127568d52538d6ac2f9ea9e6"
+      url "https://github.com/h4-labs/agenttap/releases/download/v0.14.0/agenttap_v0.14.0_linux_arm64"
+      sha256 "9335fbdb1b934638beeb4d45a4a1da4fa8717d3674581a6ba859adfeb3fda5a3"
     else
-      url "https://github.com/h4-labs/agenttap/releases/download/v0.13.0/agenttap_v0.13.0_linux_amd64"
-      sha256 "c1401a626cbdf0c7e6b3e4361f0877dc49f2a6b2d6fb6cf8eaca04f935e0ce83"
+      url "https://github.com/h4-labs/agenttap/releases/download/v0.14.0/agenttap_v0.14.0_linux_amd64"
+      sha256 "a65d11adfbe1ce7540d7936ed55c564c6f36a5a81bf55b841eec7297bb2429f5"
     end
   end
 
@@ -30,6 +30,6 @@ class Agenttap < Formula
   end
 
   test do
-    assert_match "0.12.0", shell_output("#{bin}/agenttap version")
+    assert_match "0.14.0", shell_output("#{bin}/agenttap version")
   end
 end
