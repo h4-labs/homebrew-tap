@@ -1,16 +1,16 @@
 class BloodYara < Formula
   desc "Zero-authority YARA-subset scanner, bounded hex/Thompson-NFA engine, entropy triage, MITRE ATT&CK tags, and MCP server in Blood"
   homepage "https://github.com/h4-labs/blood-yara"
-  version "0.7.0"
+  version "0.8.0"
   license "Apache-2.0"
 
   on_linux do
     if Hardware::CPU.intel?
-      url "https://github.com/h4-labs/blood-yara/releases/download/v0.7.0/blood-yara-v0.7.0-linux-x86_64.tar.gz"
-      sha256 "7c8d9a29a400373758e00266483e2960c3d7215757e80a62dc8ba30590e930df"
+      url "https://github.com/h4-labs/blood-yara/releases/download/v0.8.0/blood-yara-v0.8.0-linux-x86_64.tar.gz"
+      sha256 "702dce5c6fc6060792185a5b3053709613b22a448ad3b2747bbc7dfd8e261b2f"
     elsif Hardware::CPU.arm?
-      url "https://github.com/h4-labs/blood-yara/releases/download/v0.7.0/blood-yara-v0.7.0-linux-arm64.tar.gz"
-      sha256 "b07a451b47fc547a73c94a6f2b4f64fdb6f63689d173579cab2a931b5ad37558"
+      url "https://github.com/h4-labs/blood-yara/releases/download/v0.8.0/blood-yara-v0.8.0-linux-arm64.tar.gz"
+      sha256 "bf67cfc854f158f890151cde77e2adf028969e6ceac9307a6cb59eca8298bbf5"
     end
   end
 
