@@ -19,6 +19,6 @@ class BloodYara < Formula
   end
 
   test do
-    assert_match "0.7.0", shell_output("#{bin}/blood-yara version")
+    assert_match "0.8.0", shell_output("#{bin}/blood-yara version")
   end
 end
