@@ -1,26 +1,26 @@
 class Agenttap < Formula
   desc "Offline MCP config scanner and inline runtime security proxy"
   homepage "https://github.com/h4-labs/agenttap"
-  version "0.12.0"
+  version "0.12.1"
   license "Apache-2.0"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/h4-labs/agenttap/releases/download/v0.12.0/agenttap_v0.12.0_darwin_arm64"
-      sha256 "e37ad664a1d7ea1679eca6bcd83b623802dd73dfb2553a3809f8030dd13c64bf"
+      url "https://github.com/h4-labs/agenttap/releases/download/v0.12.1/agenttap_v0.12.1_darwin_arm64"
+      sha256 "7764819c007d9958d6988042a7fe052bae3930e6f6ba8087086f594a60417cf4"
     else
-      url "https://github.com/h4-labs/agenttap/releases/download/v0.12.0/agenttap_v0.12.0_darwin_amd64"
-      sha256 "ca83c1b26380770c60b1ba6dc19c6931643368aa89be5529449d494bb3e66e01"
+      url "https://github.com/h4-labs/agenttap/releases/download/v0.12.1/agenttap_v0.12.1_darwin_amd64"
+      sha256 "ca22f45def14cd44ee0161cfcbfeae1df8200f5b773f0102b5fa60052a632a2b"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/h4-labs/agenttap/releases/download/v0.12.0/agenttap_v0.12.0_linux_arm64"
-      sha256 "f866f448f7970dbdb2bbfc654c222f1bf9bc641282ff9657ffc04916fd713c4a"
+      url "https://github.com/h4-labs/agenttap/releases/download/v0.12.1/agenttap_v0.12.1_linux_arm64"
+      sha256 "f4e653dfe50aef1616b36fc800ced0979b5e47b74aa089c40386fb958e024e94"
     else
-      url "https://github.com/h4-labs/agenttap/releases/download/v0.12.0/agenttap_v0.12.0_linux_amd64"
-      sha256 "5878da4ba32327d1cb375da825cc9c9f462473e1fe56cb9e9e5aa64e6706c27b"
+      url "https://github.com/h4-labs/agenttap/releases/download/v0.12.1/agenttap_v0.12.1_linux_amd64"
+      sha256 "9f19b035c280834c24b478274e3bb0683cc77afdc35ac0b62660a6700c1a209d"
     end
   end
 
