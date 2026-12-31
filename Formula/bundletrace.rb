@@ -6,7 +6,7 @@ class Bundletrace < Formula
 
   on_macos do
     url "https://github.com/h4-labs/bundletrace/archive/refs/tags/v0.16.0.tar.gz"
-    sha256 "f9a9dcd8fe81df2ceff982a70afac74d623a92ebd250833c30c2cb3d2f360093"
+    sha256 "50cf66eca1fb6e6d4d7e0c718fa958ec97f04332ee2c0225744122b4f849dfb0"
     depends_on "rust" => :build
   end
 
