@@ -1,16 +1,16 @@
 class BloodHunt < Formula
   desc "Zero-authority cross-domain DFIR and AppSec correlator unifying SARIF 2.1.0, blood-sbom, blood-evtx, blood-pcap, and blood-yara in Blood"
   homepage "https://github.com/h4-labs/blood-hunt"
-  version "1.0.0"
+  version "1.1.0"
   license "Apache-2.0"
 
   on_linux do
     if Hardware::CPU.intel?
-      url "https://github.com/h4-labs/blood-hunt/releases/download/v1.0.0/blood-hunt-v1.0.0-linux-x86_64.tar.gz"
-      sha256 "b25c87a221336d0cdb864c1bcd62e667177e4fd6e6a6b6d038159dcb8747ed09"
+      url "https://github.com/h4-labs/blood-hunt/releases/download/v1.1.0/blood-hunt-v1.1.0-linux-x86_64.tar.gz"
+      sha256 "6d35391c16b6678e15d090891da04ef8e641349ba37ef62f4a634b36a0aaa5df"
     elsif Hardware::CPU.arm?
-      url "https://github.com/h4-labs/blood-hunt/releases/download/v1.0.0/blood-hunt-v1.0.0-linux-arm64.tar.gz"
-      sha256 "ddd763e745498484bd68ef69e8e2024d65213fa169524bbe6952bef2f4e84616"
+      url "https://github.com/h4-labs/blood-hunt/releases/download/v1.1.0/blood-hunt-v1.1.0-linux-arm64.tar.gz"
+      sha256 "8c9633427a35dad9284e79ccbb24f814032bf01ada5a31ba16795d6ef6411241"
     end
   end
 
