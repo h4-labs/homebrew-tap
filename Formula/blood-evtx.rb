@@ -1,16 +1,16 @@
 class BloodEvtx < Formula
   desc "Zero-authority Windows EVTX parser, slack carver, tamper detector, process-tree reconstructor, Sigma v2 matcher, and MCP server in Blood"
   homepage "https://github.com/h4-labs/blood-evtx"
-  version "0.9.0"
+  version "0.9.1"
   license "Apache-2.0"
 
   on_linux do
     if Hardware::CPU.intel?
-      url "https://github.com/h4-labs/blood-evtx/releases/download/v0.9.0/blood-evtx-v0.9.0-linux-x86_64.tar.gz"
-      sha256 "8bd5b8917c817f33f12b6ccc391ae944b31a4017d2158f02d3b476e3ad38db03"
+      url "https://github.com/h4-labs/blood-evtx/releases/download/v0.9.1/blood-evtx-v0.9.1-linux-x86_64.tar.gz"
+      sha256 "45b977b2152e8c6f2494435d399202630fac7b6d80af53afc963b6a9b4236cde"
     elsif Hardware::CPU.arm?
-      url "https://github.com/h4-labs/blood-evtx/releases/download/v0.9.0/blood-evtx-v0.9.0-linux-arm64.tar.gz"
-      sha256 "10b7874752fcd9cb20201c744631f196d3e75a5bac46f6390190587f43061193"
+      url "https://github.com/h4-labs/blood-evtx/releases/download/v0.9.1/blood-evtx-v0.9.1-linux-arm64.tar.gz"
+      sha256 "6c5f56cb69d5c050e1fa2a039fa32472e463d57ee0549615fb159da8832784cf"
     end
   end
 
