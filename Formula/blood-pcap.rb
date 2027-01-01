@@ -6,10 +6,10 @@ class BloodPcap < Formula
 
   on_linux do
     if Hardware::CPU.intel?
-      url "https://github.com/h4-labs/blood-pcap/releases/download/v0.9.1/blood-pcap-v0.9.1-linux-x86_64.tar.gz"
+      url "https://github.com/h4-labs/blood-pcap/releases/download/v0.10.0/blood-pcap-v0.10.0-linux-x86_64.tar.gz"
       sha256 "dc68e51f2381e93b93b042bad8565f4a0feb8d4704ef6331ca1b470bc197a3a8"
     elsif Hardware::CPU.arm?
-      url "https://github.com/h4-labs/blood-pcap/releases/download/v0.9.1/blood-pcap-v0.9.1-linux-arm64.tar.gz"
+      url "https://github.com/h4-labs/blood-pcap/releases/download/v0.10.0/blood-pcap-v0.10.0-linux-arm64.tar.gz"
       sha256 "4f02db1b5d3c0b6c9e3dd3577d02fb023dbabb053d05aeff58e54b56873c29e6"
     end
   end
