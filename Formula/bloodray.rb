@@ -1,16 +1,16 @@
 class Bloodray < Formula
   desc "Zero-authority offline reverse-engineering workbench, triple-ISA emulator, and structured decompiler in pure Blood"
   homepage "https://github.com/h4-labs/bloodray"
-  version "9.2.1"
+  version "9.3.0"
   license "Apache-2.0"
 
   on_linux do
     if Hardware::CPU.intel?
-      url "https://github.com/h4-labs/bloodray/releases/download/v9.2.1/bloodray-v9.2.1-linux-x86_64.tar.gz"
-      sha256 "9f8416b4b3ea4a599a01c2935e3df4e6056d3bb630d2c3917ccbc48c1c08b319"
+      url "https://github.com/h4-labs/bloodray/releases/download/v9.3.0/bloodray-v9.3.0-linux-x86_64.tar.gz"
+      sha256 "bd01730772cb8dbe8e0b6aee199da7f043911ba22bbfac564a80ee8e105a129b"
     elsif Hardware::CPU.arm?
-      url "https://github.com/h4-labs/bloodray/releases/download/v9.2.1/bloodray-v9.2.1-linux-arm64.tar.gz"
-      sha256 "7aae8f0fd0e9434ff66a6415dfe3272e8f60f4112c5213f46bd489b119e7511c"
+      url "https://github.com/h4-labs/bloodray/releases/download/v9.3.0/bloodray-v9.3.0-linux-arm64.tar.gz"
+      sha256 "83740edd8135bac4ca120803c6b7d8d2b2ee265e5b4495f63155928c3f04afbd"
     end
   end
 
