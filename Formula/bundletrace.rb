@@ -5,8 +5,8 @@ class Bundletrace < Formula
   license "Apache-2.0"
 
   on_macos do
-    url "https://github.com/h4-labs/bundletrace/archive/refs/tags/v0.16.0.tar.gz"
-    sha256 "50cf66eca1fb6e6d4d7e0c718fa958ec97f04332ee2c0225744122b4f849dfb0"
+    url "https://github.com/h4-labs/bundletrace/archive/refs/tags/v0.17.0.tar.gz"
+    sha256 "d53ce2b93051a62484c65c3ce4c8ea9fe32a82ac3deee103cf3ca04bb81d596a"
     depends_on "rust" => :build
   end
 
