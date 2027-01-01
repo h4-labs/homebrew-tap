@@ -1,16 +1,16 @@
 class BloodHunt < Formula
-  desc "Zero-authority cross-domain DFIR, binary-analysis, AI-agent, and supply-chain correlation studio with 8-domain differential proof fabric and matrix-diff trajectory engine in Blood"
+  desc "Zero-authority cross-domain DFIR, binary-analysis, AI-agent, and supply-chain correlation studio with 8-domain differential proof fabric and source-bound matrix attestation in Blood"
   homepage "https://github.com/h4-labs/blood-hunt"
-  version "2.11.0"
+  version "2.12.0"
   license "Apache-2.0"
 
   on_linux do
     if Hardware::CPU.intel?
-      url "https://github.com/h4-labs/blood-hunt/releases/download/v2.11.0/blood-hunt-v2.11.0-linux-x86_64.tar.gz"
-      sha256 "a7242f2ff53914bc52d20111a676492a749b655768f84359ccd05eda2de50e68"
+      url "https://github.com/h4-labs/blood-hunt/releases/download/v2.12.0/blood-hunt-v2.12.0-linux-x86_64.tar.gz"
+      sha256 "4b12209cb6d56f2ba0240fff6df892d79c43a9353af9b4aa29a0f32ff5aaf597"
     elsif Hardware::CPU.arm?
-      url "https://github.com/h4-labs/blood-hunt/releases/download/v2.11.0/blood-hunt-v2.11.0-linux-arm64.tar.gz"
-      sha256 "0d50dd51e1c916b231dcb944a4d9cc72e63fda6f49e3ebf0818353bd6ac6c9d5"
+      url "https://github.com/h4-labs/blood-hunt/releases/download/v2.12.0/blood-hunt-v2.12.0-linux-arm64.tar.gz"
+      sha256 "3cbf8dac0b0747869f331a6ddd55ef6008339c5ac7e23efd7d52e731018e80ce"
     end
   end
 
@@ -19,6 +19,6 @@ class BloodHunt < Formula
   end
 
   test do
-    assert_match "2.11.0", shell_output("#{bin}/blood-hunt version")
+    assert_match "2.12.0", shell_output("#{bin}/blood-hunt version")
   end
 end
