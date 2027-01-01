@@ -1,16 +1,16 @@
 class BloodSbom < Formula
   desc "Supply-chain SBOM, CBOM, OpenVEX, call-graph reachability, archive, binary, and MCP auditor for Blood"
   homepage "https://github.com/h4-labs/blood-sbom"
-  version "1.6.0"
+  version "1.7.0"
   license "Apache-2.0"
 
   on_linux do
     if Hardware::CPU.intel?
-      url "https://github.com/h4-labs/blood-sbom/releases/download/v1.6.0/blood-sbom-v1.6.0-linux-x86_64.tar.gz"
-      sha256 "3ddea2c89b58e949a66b8dd1e871a043b09aa5b575a5567e7d3bb1a9412c4c44"
+      url "https://github.com/h4-labs/blood-sbom/releases/download/v1.7.0/blood-sbom-v1.7.0-linux-x86_64.tar.gz"
+      sha256 "989a669ad5bf209cbf845847e865bd6fabffe94b87e66b0fb9e8901162648a51"
     elsif Hardware::CPU.arm?
-      url "https://github.com/h4-labs/blood-sbom/releases/download/v1.6.0/blood-sbom-v1.6.0-linux-arm64.tar.gz"
-      sha256 "2cd06fe76e7bf532ee422b783be907a7eb88e23c0b2745f1bb6c8072c57ddf91"
+      url "https://github.com/h4-labs/blood-sbom/releases/download/v1.7.0/blood-sbom-v1.7.0-linux-arm64.tar.gz"
+      sha256 "be33d54d5030d6514dee2f85aae6bff3d126cd6c6d59ad18245f543212db8125"
     end
   end
 
