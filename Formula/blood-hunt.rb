@@ -19,6 +19,6 @@ class BloodHunt < Formula
   end
 
   test do
-    assert_match "2.5.0", shell_output("#{bin}/blood-hunt version")
+    assert_match "2.6.0", shell_output("#{bin}/blood-hunt version")
   end
 end
