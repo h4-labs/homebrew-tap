@@ -1,13 +1,16 @@
 class Bpfguard < Formula
   desc "Zero-kernel static eBPF ELF & BTF capability auditor, rootkit kill-chain detector, and bpflock.json drift gate"
   homepage "https://github.com/h4-labs/bpfguard"
-  version "0.1.0"
+  version "0.1.1"
   license "Apache-2.0"
 
   on_linux do
     if Hardware::CPU.intel?
-      url "https://github.com/h4-labs/bpfguard/releases/download/v0.1.0/bpfguard-v0.1.0-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "ae03ebd23365a21848eae0f60b156a51c4900c45aa535585634fe133491fd8fc"
+      url "https://github.com/h4-labs/bpfguard/releases/download/v0.1.1/bpfguard-v0.1.1-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "f0ea61af5bd4083709b969518d98d6d30237e97974cfdf9528da338fbda0ed98"
+    elsif Hardware::CPU.arm?
+      url "https://github.com/h4-labs/bpfguard/releases/download/v0.1.1/bpfguard-v0.1.1-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "5635edf427bcbd4a27226c08139f819e0392ab74a8241a2ad52677337142a077"
     end
   end
 
