@@ -1,16 +1,16 @@
 class Bloodtrap < Formula
   desc "Zero-authority pure-Blood static analyzer for runtime-trap, allocation-DoS, and parser-soundness defects"
   homepage "https://github.com/h4-labs/bloodtrap"
-  version "0.4.7"
+  version "0.5.0"
   license "Apache-2.0"
 
   on_linux do
     if Hardware::CPU.intel?
-      url "https://github.com/h4-labs/bloodtrap/releases/download/v0.4.7/bloodtrap-v0.4.7-linux-x86_64.tar.gz"
-      sha256 "544e17db9c8d3b5fc127cc09c39cda71a0df2a001d5403082f8a3db796e844cd"
+      url "https://github.com/h4-labs/bloodtrap/releases/download/v0.5.0/bloodtrap-v0.5.0-linux-x86_64.tar.gz"
+      sha256 "59d6c98d26b1c6b68917ebc51046d516c6d2ade527e931a137717010b53e81b4"
     elsif Hardware::CPU.arm?
-      url "https://github.com/h4-labs/bloodtrap/releases/download/v0.4.7/bloodtrap-v0.4.7-linux-arm64.tar.gz"
-      sha256 "5a08c3f814b85d619f1f3387220a9a60d9dc4790b3daab15c23c59610b27c5eb"
+      url "https://github.com/h4-labs/bloodtrap/releases/download/v0.5.0/bloodtrap-v0.5.0-linux-arm64.tar.gz"
+      sha256 "458d9ecf1f50f6e634e497f42615e69d3aff29a1b3ea1d4e2c53ff2a6565eed8"
     end
   end
 
