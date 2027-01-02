@@ -6,10 +6,10 @@ class Bloodtrap < Formula
 
   on_linux do
     if Hardware::CPU.intel?
-      url "https://github.com/h4-labs/bloodtrap/releases/download/v0.4.4/bloodtrap-v0.4.3-linux-x86_64.tar.gz"
+      url "https://github.com/h4-labs/bloodtrap/releases/download/v0.4.4/bloodtrap-v0.4.4-linux-x86_64.tar.gz"
       sha256 "5ef7cd4b42c81cccf487a7458cf90628f38693a3694d625a6e0b0afecc7d7ce8"
     elsif Hardware::CPU.arm?
-      url "https://github.com/h4-labs/bloodtrap/releases/download/v0.4.4/bloodtrap-v0.4.3-linux-arm64.tar.gz"
+      url "https://github.com/h4-labs/bloodtrap/releases/download/v0.4.4/bloodtrap-v0.4.4-linux-arm64.tar.gz"
       sha256 "33a417c0fbf72a32cf6c761c06ebb26be571a2f9ffc453f731a4e4edf34ee515"
     end
   end
